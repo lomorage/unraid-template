@@ -13,7 +13,7 @@
   <Category>Backup: MediaApp:Video MediaApp:Photos MediaServer:Video MediaServer:Photos Status:Stable</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://lomorage.com/img/logo.png</Icon>
+  <Icon>https://raw.githubusercontent.com/lomorage/unraid-template/master/images/lomo-backend-icon.png</Icon>
   <ExtraParams>--user=99:100</ExtraParams>
   <PostArgs>8000</PostArgs>
   <CPUset/>
